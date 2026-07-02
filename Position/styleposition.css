@@ -1,0 +1,54 @@
+body {
+    background-color: #ae7a7a;
+}
+
+.header,.footer {
+    height: 50px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: violet;
+    /*z-index: 10;*/
+}
+.footer  {
+    background-color: lightcoral;
+    position: fixed;
+    bottom: 0;
+
+}
+.main {
+    background-color:fuchsia ;
+    height: 1200px;
+    position: relative;
+}
+
+.main > div {
+    height: 100px;
+    width: 60%;  /* это общие свойства*!*/
+    /*display: inline;*/
+    display: inline-block;
+    font-size: 50px;
+}
+.div1 {
+    background-color: #f7ff00;
+    /*position: fixed;*/
+    /*position: relative;*/
+    position: absolute;
+    top:30px;
+    left:100px;
+    z-index: 100;
+}
+.div2 {
+    /*margin-left: -5px;*/
+    /*margin-right: -5px;*/
+    background-color: blue;
+    position: relative;
+    z-index: 200;
+}
+.div3 {
+    background-color: lightgreen;
+    position: relative;
+    z-index: 300;
+}
