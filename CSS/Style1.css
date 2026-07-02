@@ -1,0 +1,17 @@
+.header {
+    height: 388px;
+    background-image: url("../Images/coffee-bgnd.jpeg") ;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.header h1 {
+    margin: 0;
+    text-align: center;
+    font-family: Covered By ;
+    font-size: 60px;
+
+
+
+}
