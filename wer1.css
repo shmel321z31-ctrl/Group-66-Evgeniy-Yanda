@@ -1,0 +1,22 @@
+.div1 {
+    display: inline-block;
+    width: 80vw;
+    max-width: 800px;
+    min-width: 600px;
+
+    height: 400px;
+    background-color: bisque;
+    font-size: 24px;
+    margin: 36px;
+    text-align: center;
+}
+p {
+    margin: 10%;
+    /*font-size: 36px;*/
+    font-size: 1em;
+    padding: 1rem;
+}
+
+body {
+    text-align: center;
+}
